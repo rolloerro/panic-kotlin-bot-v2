@@ -1,0 +1,9 @@
+# Kotlin / Gradle
+/build/
+.gradle/
+out/
+.idea/
+*.iml
+
+# Env and secrets
+.env
